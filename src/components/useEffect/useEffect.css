@@ -1,0 +1,22 @@
+* {
+    margin: 00px;
+    padding: 00px;
+    background: #222;
+    color:white;
+}
+/* .main-div{
+
+    background: blue; */
+
+/* } */
+
+button {
+    padding: 5px;
+    margin: 5px;
+    background: #666;
+}
+
+button :hover {
+
+    background: #777;
+}
